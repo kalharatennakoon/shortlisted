@@ -15,7 +15,7 @@ export const THEME_CHOICES: { id: ThemeChoice; label: string }[] = [
 
 const STORAGE_KEY = 'shortlisted-theme'
 /** The page background in each theme, for the browser's own bars (`theme-color`). Same as `--bg`. */
-const THEME_COLOR = { light: '#ffffff', dark: '#0f1217' }
+const THEME_COLOR = { light: '#ffffff', dark: '#0c0d10' }
 
 const systemDark = window.matchMedia('(prefers-color-scheme: dark)')
 

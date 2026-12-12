@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useAuth } from '../lib/auth'
-import { APP_VERSION, CONTACT_EMAIL, DESKTOP_VERSION, OWNER_NAME } from '../lib/config'
+import { CONTACT_EMAIL, DESKTOP_VERSION, OWNER_NAME } from '../lib/config'
 import { isDesktop } from '../lib/desktop'
 import { Logo, MailIcon } from './Icons'
 
@@ -20,8 +20,6 @@ export default function Footer({ compact = false }: { compact?: boolean }) {
         <span>© {year} Shortlisted</span>
         <span>Built by {OWNER_NAME} in Sri&nbsp;Lanka</span>
       </p>
-      {/* Not in the desktop app: its versions are in Profile & settings → Desktop app */}
-      {!isDesktop && <span className="version" title="App version">v{APP_VERSION}</span>}
     </div>
   )
 

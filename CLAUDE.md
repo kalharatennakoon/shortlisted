@@ -153,7 +153,7 @@ web app (PWA) was the alternative considered earlier. `desktop/README.md` has th
   ones kept); `desktop-latest` is replaced each time and is what `deploy.yml` serves from `/downloads/`.
 - Two version numbers on purpose: `APP_VERSION` (the site, "v3.0") and the app's own `version` (only bumped when
   `desktop/` changes); Kalhara chose that over renumbering the app or locking the two together (October 2026).
-  The footer shows the site version on the web only; inside the app it shows none (Kalhara removed it, October 2026).
+  The footer shows no version anywhere (Kalhara removed it from the app in October 2026 and from the web in December 2026).
 - Icons: `scripts/make-icons.py` (Pillow) draws them from the logo's measurements: `desktop/build/icon.png` and
   `icon.icns` for the Mac (tile and shadow on a 1024px canvas), `icon.ico` for Windows (the tile fills the square,
   each size drawn at its own size). Colours and size are settings at its top; don't edit the image files by hand.
@@ -467,7 +467,7 @@ src/
   components/DeleteAccountDialog.tsx  Typed-DELETE confirm; opened from the Profile page
   components/PasswordInput.tsx  Password field with show/hide eye toggle (use for every password input)
   components/Footer.tsx  Full footer (brand + tagline, Product / Privacy / Get in touch columns, © + Built by <name> in
-                       Sri Lanka + version) on landing + privacy; `compact` slim bar inside AppShell. No portfolio link
+                       Sri Lanka, no version) on landing + privacy; `compact` slim bar inside AppShell. No portfolio link
   components/Icons.tsx  Inline SVG icons + Logo (SVG, unique gradient ids via useId)
 supabase/functions/    Edge Functions, deployed by hand (each has a README): `reminders` (email digest) and `job-link`
                        (quick add: index.ts fetches the posting safely, extract.ts reads it, extract.test.ts)
@@ -523,7 +523,7 @@ desktop/               The Windows and Mac app: main.js (window, links, sign-in 
   phone home screen.
 
 ## Charts
-- Hand-built HTML/CSS, no chart library. One series per chart in `--series-1` (light `#2a78d6`, dark theme `#3987e5`, both validated for contrast on the app surfaces).
+- Hand-built HTML/CSS, no chart library. One series per chart in `--series-1`, the accent (light `#2d4ef5`, dark theme `#7c8cff`, both validated for contrast on the app surfaces).
 - "Response rate" = share with status Interviewed, Offered, Accepted or Rejected (any reply counts). Defined in `lib/stats.ts`.
 - Every chart has a hover tooltip and a "Show table" fallback; keep both when adding charts.
 - Exception to one series: the status split bar uses the `.status-*` colours, always with its labelled legend.
